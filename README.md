@@ -81,8 +81,8 @@ This is a demonstration project and should not be used as-is in production. In a
 
 ## Technologies Used
 
-- Spring Boot
+- Spring Boot - 4.0.0 (M2)
 - Spring Cloud Netflix Eureka
 - Jersey Client
-- Java
+- Java - 24
 - Maven
