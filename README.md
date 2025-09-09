@@ -58,8 +58,8 @@ The project consists of three main components:
 ## Accessing the Services
 
 - Eureka Dashboard: http://localhost:8761
-- Order Service: http://localhost:8081
-- Payment Service: http://localhost:8082
+- Order Service: http://localhost:8080
+- Payment Service: http://localhost:8081
 
 ## Purpose of this PoC
 
